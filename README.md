@@ -13,14 +13,20 @@ and geometry.  After taking this course, students will be able to:
 * Read and discuss recent research in the field.
 * Present (both orally and written) topics in computational topology and
   geometry to peers.
+* Apply techniques from related classes (Computational Topology, Computational
+  Geometry, Algorithms, Linear Algebra) to open problems in the field.
 
 ## Prerequisites
 
 This seminar assumes that you are familiar with the following topics: set
 theory, vector spaces, runtime analysis, and basic data structures. A student in
-this class must be familiar with proof techniques, including proof by
-induction and proof by contradiction. Undergraduates must have earned a B+ or
-higher in a proofs class (CSCI 246 or M 242).
+this class must be familiar with proof techniques, including proof by induction
+and proof by contradiction. Undergraduates must have earned a B+ or higher in a
+proofs class (CSCI 246 or M 242), and is encouraged to have completed either
+Algorithms (CSCI 432) or Topology (M 476). A graduate student is expected to
+have a B+ or higher in Linear Algebra (M 333) and Algorithms (CSCI 532), and is
+encouraged to have completed either Computational Topology (CSCI 535) or
+Computational Geometry (CSCI 534).
 
 ## When and Where?
 
